@@ -1,0 +1,167 @@
+Threat Intelligence IP Reputation Report
+======================================================================
+
+1. Executive Summary
+----------------------------------------------------------------------
+Total IPs checked: 15
+High risk IPs: 0
+Medium risk IPs: 0
+Low risk IPs: 15
+
+2. Detailed Findings
+----------------------------------------------------------------------
+IP Address: 150.183.249.110
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: KR
+ISP: KISTI
+Usage Type: University/College/School
+Domain: dotnamekorea.com
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 60.30.224.116
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: CN
+ISP: CNPC Dagang Oilfield Communication Corporation
+Usage Type: Fixed Line ISP
+Domain: chinaunicom.cn
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 195.129.24.210
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: DE
+ISP: Numan-Schuitemaker
+Usage Type: Fixed Line ISP
+Domain: rslcom.be
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 218.188.2.4
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: HK
+ISP: HGC Global Communications Limited
+Usage Type: Fixed Line ISP
+Domain: hgc.com.hk
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 220.117.241.87
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: KR
+ISP: Korea Telecom
+Usage Type: Fixed Line ISP
+Domain: kt.com
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 65.166.159.14
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: US
+ISP: Cogent Communications, LLC
+Usage Type: Fixed Line ISP
+Domain: cogentco.com
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 209.152.168.249
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: SE
+ISP: WebHostPlus Inc
+Usage Type: Data Center/Web Hosting/Transit
+Domain: webhostplus.com
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 218.22.3.51
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: CN
+ISP: CHINANET Anhui province network
+Usage Type: Fixed Line ISP
+Domain: chinatelecom.cn
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 61.53.154.93
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: CN
+ISP: China Unicom Henan province network
+Usage Type: Fixed Line ISP
+Domain: chinaunicom.cn
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 217.60.212.66
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: CL
+ISP: GOLD IP L.L.C-FZ
+Usage Type: Data Center/Web Hosting/Transit
+Domain: goldipv4.com
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 211.115.206.155
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: KR
+ISP: Hostway
+Usage Type: Data Center/Web Hosting/Transit
+Domain: hostway.co.kr
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 210.229.150.228
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: JP
+ISP: KDDI CORPORATION
+Usage Type: Fixed Line ISP
+Domain: kddi.com
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 218.16.122.48
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: CN
+ISP: CHINANET Guangdong province network
+Usage Type: Data Center/Web Hosting/Transit
+Domain: chinatelecom.cn
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 212.0.132.20
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: SD
+ISP: ISP,Communication & Computer
+Usage Type: Mobile ISP
+Domain: zinanet.net
+Last Reported At: None
+----------------------------------------------------------------------
+IP Address: 210.76.59.29
+Risk Level: Low
+Abuse Confidence Score: 0
+Total Reports: 0
+Country Code: CN
+ISP: Electron Resserch institution of Heilongjiang Province
+Usage Type: Fixed Line ISP
+Domain: dragon.net.cn
+Last Reported At: None
+----------------------------------------------------------------------
+
+3. Analyst Notes
+----------------------------------------------------------------------
+IPs with high abuse confidence scores may indicate known malicious infrastructure.
+These results should be used to support triage and investigation, not as the sole basis for blocking decisions.

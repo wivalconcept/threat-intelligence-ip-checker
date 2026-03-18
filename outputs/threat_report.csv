@@ -1,0 +1,16 @@
+ip,is_public,ip_version,country_code,usage_type,isp,domain,total_reports,abuse_confidence_score,last_reported_at,risk_level
+150.183.249.110,True,4,KR,University/College/School,KISTI,dotnamekorea.com,0,0,,Low
+60.30.224.116,True,4,CN,Fixed Line ISP,CNPC Dagang Oilfield Communication Corporation,chinaunicom.cn,0,0,,Low
+195.129.24.210,True,4,DE,Fixed Line ISP,Numan-Schuitemaker,rslcom.be,0,0,,Low
+218.188.2.4,True,4,HK,Fixed Line ISP,HGC Global Communications Limited,hgc.com.hk,0,0,,Low
+220.117.241.87,True,4,KR,Fixed Line ISP,Korea Telecom,kt.com,0,0,,Low
+65.166.159.14,True,4,US,Fixed Line ISP,"Cogent Communications, LLC",cogentco.com,0,0,,Low
+209.152.168.249,True,4,SE,Data Center/Web Hosting/Transit,WebHostPlus Inc,webhostplus.com,0,0,,Low
+218.22.3.51,True,4,CN,Fixed Line ISP,CHINANET Anhui province network,chinatelecom.cn,0,0,,Low
+61.53.154.93,True,4,CN,Fixed Line ISP,China Unicom Henan province network,chinaunicom.cn,0,0,,Low
+217.60.212.66,True,4,CL,Data Center/Web Hosting/Transit,GOLD IP L.L.C-FZ,goldipv4.com,0,0,,Low
+211.115.206.155,True,4,KR,Data Center/Web Hosting/Transit,Hostway,hostway.co.kr,0,0,,Low
+210.229.150.228,True,4,JP,Fixed Line ISP,KDDI CORPORATION,kddi.com,0,0,,Low
+218.16.122.48,True,4,CN,Data Center/Web Hosting/Transit,CHINANET Guangdong province network,chinatelecom.cn,0,0,,Low
+212.0.132.20,True,4,SD,Mobile ISP,"ISP,Communication & Computer",zinanet.net,0,0,,Low
+210.76.59.29,True,4,CN,Fixed Line ISP,Electron Resserch institution of Heilongjiang Province,dragon.net.cn,0,0,,Low
