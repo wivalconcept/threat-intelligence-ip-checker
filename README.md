@@ -45,10 +45,11 @@ JSON
 ## 🧠 Detection Logic
 
 Risk levels are assigned based on abuse confidence score:
-
+```
 0–19   → Low
 20–59  → Medium
 60+    → High
+```
 ## 📁 Project Structure
 ```
 threat-intelligence-ip-checker
@@ -104,13 +105,15 @@ Threat Report (CSV)
 Raw Results (JSON)
 
 ## 🔍 Example Output (Snippet)
+```
 IP Address: 218.188.2.4
 Risk Level: High
 Abuse Confidence Score: 85
 Total Reports: 120
 Country Code: HK
 ISP: Example ISP
-🛠️ Technologies Used
+```
+## 🛠️ Technologies Used
 
 Python
 
